@@ -1,0 +1,25 @@
+/* Base reset only - all real theming lives in App.css (the actual design
+   system, driven by CSS variables + the [data-theme] attribute). This file
+   used to carry a generic Vite-template palette/#root layout that had no
+   connection to any component and was actively fighting the app's own
+   full-bleed layout (a leftover boxed width + border-inline rule) - removed. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
